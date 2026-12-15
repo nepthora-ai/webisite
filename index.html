@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nepthora.ai — Coming Soon</title>
+  <meta name="description" content="nepthora.ai is almost ready. Leave your email and we'll let you know the moment the curtain rises." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="nepthora.ai — Coming Soon" />
+  <meta property="og:description" content="Something is taking shape backstage. Be the first to know." />
+  <meta property="og:image" content="assets/img/og-image.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="stage">
+    <div class="particles" id="particles" aria-hidden="true"></div>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+    <div class="glow glow--left" aria-hidden="true"></div>
+    <div class="glow glow--right" aria-hidden="true"></div>
+    <div class="glow glow--center" aria-hidden="true"></div>
+
+    <main class="card">
+      <div class="mark-wrap reveal">
+        <span class="mark-ring" aria-hidden="true"></span>
+        <svg class="mark" viewBox="0 0 120 120" width="64" height="64" role="img" aria-label="nepthora.ai mark">
+          <rect width="120" height="120" rx="28" fill="#4A1D5E" stroke="#D9B26F" stroke-width="2" />
+          <path class="mark__stroke" d="M36 86 V34 L84 86 V55" stroke="#F8F4EE" stroke-width="12"
+                stroke-linejoin="round" stroke-linecap="round" fill="none" />
+          <circle class="mark__dot" cx="84" cy="33" r="8.5" fill="#D9B26F" />
+        </svg>
+      </div>
+
+      <p class="wordmark reveal">nepthora<span class="wordmark__dot">.</span>ai</p>
+
+      <div class="pill reveal">
+        <span class="pill__dot" aria-hidden="true"></span>
+        AI Company &mdash; Launching Soon
+      </div>
+
+      <p class="eyebrow reveal" id="eyebrow">
+        <span class="eyebrow__word" data-i="0">Think</span>
+        <span class="eyebrow__sep">&middot;</span>
+        <span class="eyebrow__word" data-i="1">Act</span>
+        <span class="eyebrow__sep">&middot;</span>
+        <span class="eyebrow__word" data-i="2">Resolve</span>
+      </p>
+
+      <h1 class="headline reveal">Something is taking shape backstage.</h1>
+
+      <p class="subtext reveal">
+        We're putting the finishing touches on what's next. Leave your email
+        and we'll let you know the moment the curtain rises &mdash; nothing else, no noise.
+      </p>
+
+      <form class="notify reveal" id="notify-form" novalidate>
+        <label class="sr-only" for="email">Email address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="notify__input"
+          placeholder="you@email.com"
+          autocomplete="email"
+          required
+        />
+        <button type="submit" class="notify__button" id="notify-button">
+          <span class="notify__button-label">Notify me</span>
+        </button>
+      </form>
+      <p class="notify__status reveal" id="notify-status" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer class="footer reveal">
+      <p>&copy; <span id="year"></span> nepthora.ai &mdash; All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
